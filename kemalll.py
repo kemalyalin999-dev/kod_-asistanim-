@@ -1,0 +1,1 @@
+isim =input("adınızı girin ")
